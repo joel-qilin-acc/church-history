@@ -42,7 +42,7 @@ function AutoFit({ children }: { children: React.ReactNode }) {
         const center = box.getCenter(new THREE.Vector3())
         const scale = 3.0 / maxDim
         groupRef.current.scale.setScalar(scale)
-        groupRef.current.position.set(-center.x * scale, -center.y * scale, -center.z * scale)
+        groupRef.current.position.set(-center.x * scale, -center.y * scale - 0.8, -center.z * scale)
             ; (camera as THREE.PerspectiveCamera).lookAt(0, 0, 0)
         camera.updateProjectionMatrix()
 
@@ -109,7 +109,7 @@ export function ThreeScene() {
     }
 
     return (
-        <div ref={containerRef} className="w-full h-full min-h-[450px] touch-none cursor-grab active:cursor-grabbing">
+        <div ref={containerRef} className="w-full h-full touch-none cursor-grab active:cursor-grabbing">
             <Canvas
                 shadows={false}
                 dpr={[1, 1.5]}
@@ -138,7 +138,7 @@ export function ThreeScene() {
                 {/* OrbitControls — drag to rotate, scroll to zoom */}
                 <OrbitControls
                     enablePan={false}
-                    enableZoom={true}
+                    enableZoom={false}
                     minPolarAngle={Math.PI / 2}
                     maxPolarAngle={Math.PI / 2}
                     minAzimuthAngle={-Math.PI / 5}

@@ -43,10 +43,12 @@ export default function ParishPriestPage() {
                     <div ref={imageRef} className="relative group">
                         <div className="absolute -inset-4 bg-primary/10 rounded-3xl blur-2xl group-hover:bg-primary/20 transition-colors duration-500" />
                         <Card className="relative bg-card/40 backdrop-blur-xl border-none shadow-2xl overflow-hidden rounded-3xl">
-                            <div className="aspect-[3/4] relative bg-accent/30 flex items-center justify-center">
-                                <div className="text-muted-foreground/40 font-serif italic text-center px-8">
-                                    [ High-Quality Portrait Placeholder of Parish Priest ]
-                                </div>
+                            <div className="aspect-[3/4] relative overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1544717297-fa25a809e573?q=80&w=800&auto=format&fit=crop"
+                                    alt="Rev. Fr. Joseph Thomas"
+                                    className="w-full h-full object-cover"
+                                />
                                 {/* Decorative Accent */}
                                 <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent" />
                             </div>

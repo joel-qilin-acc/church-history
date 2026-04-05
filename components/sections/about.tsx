@@ -84,8 +84,8 @@ export function About() {
                         </div>
 
                         <div className="pt-4">
-                            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium">
-                                <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
+                            <div className="inline-flex items-center gap-2 px-4 py-2 bg-amber-400/10 text-amber-400 rounded-lg text-sm font-medium">
+                                <span className="w-2 h-2 bg-amber-400 rounded-full animate-pulse" />
                                 Founded in 19XX
                             </div>
                         </div>
@@ -100,8 +100,12 @@ export function About() {
                             <CardContent className="p-0">
                                 <div className="aspect-[4/5] relative">
                                     {/* Image Placeholder with Gradient Overlay */}
+                                    <div
+                                        className="absolute inset-0 bg-cover bg-center"
+                                        style={{ backgroundImage: `url('st thomas church.jpg')` }}
+                                    />
                                     <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10" />
-                                    <div className="absolute inset-0 bg-black/40 hover:bg-black/20 transition-colors duration-500" />
+                                    <div className="absolute inset-0 bg-black/40 hover:bg-black/20 transition-colors duration-500 z-10" />
 
                                     {/* Inner Content on Card */}
                                     <div className="absolute bottom-10 left-10 right-10 z-20 space-y-2">

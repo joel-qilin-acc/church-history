@@ -12,12 +12,12 @@ export function DashboardSection() {
                     <div className="w-full aspect-video relative z-10">
                         <Image
                             priority
-                            src="/dahsboard.png"
+                            src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=1200&auto=format&fit=crop"
                             className="opacity-[0.9] rounded-2xl shadow-2xl border border-primary/10"
                             alt="Sacred Dashboard Overview"
                             sizes="100vw"
                             fill
-                            style={{ objectFit: 'contain' }}
+                            style={{ objectFit: 'cover' }}
                         />
                     </div>
                 </div>

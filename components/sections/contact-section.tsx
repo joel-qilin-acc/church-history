@@ -99,10 +99,13 @@ export function ContactSection() {
                         </div>
 
                         {/* Map Placeholder */}
-                        <div className="aspect-video w-full rounded-3xl overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
-                            <div className="w-full h-full bg-accent flex items-center justify-center text-muted-foreground italic text-center px-4">
-                                [ St Thomas Church Map - Pottamelkadavu ]
-                            </div>
+                        <div className="aspect-video w-full rounded-3xl overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 relative">
+                            <img
+                                src="https://images.unsplash.com/photo-1548625361-394073347f87?q=80&w=1200"
+                                alt="St Thomas Church Location"
+                                className="w-full h-full object-cover"
+                            />
+                            <div className="absolute inset-0 bg-black/20" />
                         </div>
                     </div>
 
@@ -145,7 +148,7 @@ export function ContactSection() {
                                         />
                                     </div>
 
-                                    <Button type="submit" disabled={isSubmitting} className="w-full py-7 text-lg bg-white text-black hover:bg-white/90 rounded-2xl shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_30px_rgba(255,255,255,0.2)] group transition-all duration-300 hover:scale-[1.02]">
+                                    <Button type="submit" disabled={isSubmitting} className="w-full py-7 text-lg bg-primary text-primary-foreground hover:bg-primary/90 rounded-2xl shadow-[0_0_20px_rgba(212,175,55,0.15)] hover:shadow-[0_0_30px_rgba(212,175,55,0.25)] group transition-all duration-300 hover:scale-[1.02]">
                                         <span className="flex items-center gap-2">
                                             {isSubmitting ? "Sending..." : "Send Message"}
                                             {!isSubmitting && <Send className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />}

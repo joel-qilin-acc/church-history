@@ -10,12 +10,12 @@ import GradientText from "@/components/ui/gradient-text"
 gsap.registerPlugin(ScrollTrigger)
 
 const galleryItems = [
-    { id: 1, title: "Altar Splendor", category: "Interior", size: "col-span-1" },
-    { id: 2, title: "Sacred Bells", category: "Architecture", size: "col-span-1" },
-    { id: 3, title: "Parish Gathering", category: "Community", size: "col-span-1 lg:col-span-2" },
-    { id: 4, title: "Evening Prayer", category: "Service", size: "col-span-1" },
-    { id: 5, title: "Stained Glass", category: "Art", size: "col-span-1" },
-    { id: 6, title: "Grand Entrance", category: "Exterior", size: "col-span-1" },
+    { id: 1, title: "Altar Splendor", category: "Interior", size: "col-span-1", image: "https://images.unsplash.com/photo-1548625361-394073347f87?q=80&w=800&auto=format&fit=crop" },
+    { id: 2, title: "Sacred Bells", category: "Architecture", size: "col-span-1", image: "https://images.unsplash.com/photo-1590076212dee-728637731778?q=80&w=800&auto=format&fit=crop" },
+    { id: 3, title: "Parish Gathering", category: "Community", size: "col-span-1 lg:col-span-2", image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=1200&auto=format&fit=crop" },
+    { id: 4, title: "Evening Prayer", category: "Service", size: "col-span-1", image: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=800&auto=format&fit=crop" },
+    { id: 5, title: "Stained Glass", category: "Art", size: "col-span-1", image: "https://images.unsplash.com/photo-1515324423000-0583f7ca2de8?q=80&w=800&auto=format&fit=crop" },
+    { id: 6, title: "Grand Entrance", category: "Exterior", size: "col-span-1", image: "https://images.unsplash.com/photo-1519449556851-5720b33ec2ec?q=80&w=800&auto=format&fit=crop" },
 ]
 
 export function Gallery() {
@@ -69,7 +69,10 @@ export function Gallery() {
                                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-500 z-10" />
 
                                 {/* Image Placeholder Effect */}
-                                <div className="absolute inset-0 bg-gradient-to-tr from-black via-primary/5 to-white/5 group-hover:scale-110 transition-transform duration-700" />
+                                <div
+                                    className="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+                                    style={{ backgroundImage: `url(${item.image})` }}
+                                />
 
                                 {/* Content Overlay */}
                                 <div className="absolute inset-0 p-8 flex flex-col justify-end z-20 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
@@ -98,7 +101,7 @@ export function Gallery() {
                 </div>
 
                 <div className="mt-16 text-center">
-                    <Button variant="ghost" className="hover:bg-primary/10 rounded-full px-8 py-6 h-auto">
+                    <Button variant="ghost" className="text-white hover:bg-primary hover:text-primary-foreground border border-primary/20 rounded-full px-8 py-6 h-auto transition-all duration-300 hover:scale-105">
                         View All Memories
                     </Button>
                 </div>

@@ -85,14 +85,14 @@ export function Hero() {
             <div className="container mx-auto px-4 md:px-6 relative z-40 text-center flex items-center justify-center min-h-screen pt-24 pb-10">
                 <div className="flex flex-col items-center space-y-0 w-full max-w-5xl">
                     {/* Native 3D Crucifix Model - Positioned to sit on the altar */}
-                    <div className="relative w-full max-w-[600px] h-[320px]">
+                    <div className="relative w-[600px] h-[320px]">
                         <div className="absolute inset-x-0 bottom-4 h-8 bg-primary/20 blur-[50px] rounded-full -z-10 opacity-40" />
                         <React.Suspense fallback={<div className="w-full h-full flex items-center justify-center text-white/50 italic animate-pulse text-[10px] tracking-widest">Establishing Devotional Connection...</div>}>
                             <ThreeScene />
                         </React.Suspense>
                     </div>
 
-                    <div className="space-y-2 max-w-4xl">
+                    <div className="space-y-2 max-w-4xl -mt-20">
                         <div className="inline-block">
                             <span className="text-[8px] md:text-[9px] uppercase tracking-[0.8em] text-primary/80 font-semibold block">
                                 Sacred • Divine • Eternal
@@ -122,7 +122,7 @@ export function Hero() {
                     >
                         <Button
                             size="lg"
-                            className="px-10 py-6 text-xs font-serif bg-white text-black hover:bg-white/90 border-none rounded-full transition-all duration-300 tracking-[0.2em] shadow-[0_0_30px_rgba(255,255,255,0.15)] hover:shadow-[0_0_50px_rgba(255,255,255,0.25)] hover:scale-105"
+                            className="px-10 py-6 text-xs font-serif bg-primary text-primary-foreground hover:bg-primary/90 border-none rounded-full transition-all duration-300 tracking-[0.2em] shadow-[0_0_30px_rgba(212,175,55,0.25)] hover:shadow-[0_0_50px_rgba(212,175,55,0.35)] hover:scale-105"
                         >
                             DISCOVER OUR STORY
                         </Button>

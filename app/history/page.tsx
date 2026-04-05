@@ -10,11 +10,11 @@ import GradientText from "@/components/ui/gradient-text"
 gsap.registerPlugin(ScrollTrigger)
 
 const historyEvents = [
-    { year: "1910", title: "The Humble Beginning", description: "Our church was founded as a small chapel by a group of dedicated families in Pottamelkadavu." },
-    { year: "1945", title: "Building the Sanctuary", description: "After years of growth, the foundation for the current stone sanctuary was laid, involving the entire community." },
-    { year: "1972", title: "Canonical Status", description: "Our parish was officially recognized as a separate entity, marked by a grand celebration." },
-    { year: "1998", title: "The Great Renovation", description: "Extensive restoration work was completed to preserve the architectural heritage while adding modern amenities." },
-    { year: "2024", title: "Continuing the Legacy", description: "Today, we stand as a lighthouse of spiritual growth and community service for thousands of faithful." },
+    { year: "1910", title: "The Humble Beginning", description: "Our church was founded as a small chapel by a group of dedicated families in Pottamelkadavu.", image: "https://images.unsplash.com/photo-1510002165504-0985559f0fce?q=80&w=800" },
+    { year: "1945", title: "Building the Sanctuary", description: "After years of growth, the foundation for the current stone sanctuary was laid, involving the entire community.", image: "https://images.unsplash.com/photo-1548625361-394073347f87?q=80&w=800" },
+    { year: "1972", title: "Canonical Status", description: "Our parish was officially recognized as a separate entity, marked by a grand celebration.", image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=800" },
+    { year: "1998", title: "The Great Renovation", description: "Extensive restoration work was completed to preserve the architectural heritage while adding modern amenities.", image: "https://images.unsplash.com/photo-1519449556851-5720b33ec2ec?q=80&w=800" },
+    { year: "2024", title: "Continuing the Legacy", description: "Today, we stand as a lighthouse of spiritual growth and community service for thousands of faithful.", image: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=800" },
 ]
 
 export default function HistoryPage() {
@@ -86,10 +86,12 @@ export default function HistoryPage() {
 
                                 <div className="w-full md:w-1/2">
                                     <div className="aspect-video bg-accent/30 rounded-3xl overflow-hidden relative group">
+                                        <img
+                                            src={event.image}
+                                            alt={event.title}
+                                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                        />
                                         <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                                        <div className="w-full h-full flex items-center justify-center text-muted-foreground/40 font-serif italic">
-                                            [ Historical Photographic Placeholder ]
-                                        </div>
                                     </div>
                                 </div>
                             </div>
