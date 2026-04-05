@@ -102,8 +102,9 @@ export function Hero() {
                             ref={titleRef}
                             className="text-[28px] md:text-[45px] lg:text-[64px] font-serif leading-[1.1] tracking-tight text-white drop-shadow-[0_10px_35px_rgba(0,0,0,0.8)]"
                         >
-                            <span className="opacity-70 font-light block mb-1 text-[11px] md:text-[13px] tracking-[0.6em] uppercase">St Thomas Church</span>
-                            POTTAMELKADAVU
+                            <span className="opacity-70 font-light block mb-1 text-[11px] md:text-[13px] tracking-[0.6em] uppercase">POTTAMELKADAVU</span>
+                            
+                            St Thomas Church
                         </h1>
                         <p
                             ref={subtitleRef}
